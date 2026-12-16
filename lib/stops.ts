@@ -87,13 +87,13 @@ export const cities: Record<SceneId, CityStop> = {
     cta: "Fly to Albany",
     center: [-73.756, 42.652],
     zoom: 6.3,
-    when: "Dec 2022 to present",
+    when: "Dec 2021 to present",
     intro: "Back across the Pacific, to New York's capital and a consulting job.",
     entries: [
       {
         title: "Software Developer",
         org: "Jahnel Group",
-        dates: "2022 to present",
+        dates: "2021 to present",
         text: "React apps, .NET APIs and serverless AWS for clients across several industries, plus workshops on cloud technologies for fellow developers. The biggest project gets its own stop, next.",
       },
       {

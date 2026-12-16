@@ -19,7 +19,7 @@ export const person = {
 };
 
 export const summary =
-  "Full-stack software engineer with over 7 years of professional application development experience. " +
+  "Full-stack software engineer with 8 years of professional application development experience. " +
   "I build web applications in TypeScript, React, Node.js, and .NET on AWS and Azure, from requirements through production support. " +
   "Most recently I spent about 2.5 years supporting New York State's Office of Cannabis Management, so I have worked on the regulated side of the cannabis industry.";
 
@@ -36,8 +36,8 @@ export const jobs: Job[] = [
     title: "Software Developer",
     org: "Jahnel Group",
     where: "New York",
-    dates: "Dec 2022 to present",
-    note: "Subcontractor to EY, supporting the NYS Office of Cannabis Management from mid-2024 to Nov 2026 (about 2.5 years); now on internal UI projects",
+    dates: "Dec 2021 to present",
+    note: "Subcontractor to EY, supporting the NYS Office of Cannabis Management from mid-2024 to Nov 2026 (about 2.5 years); now helping build EY.ai PDLC, EY's AI-native software development framework",
     bullets: [
       "Built and maintained C# / ASP.NET backend services for New York State applications, including RESTful APIs, data access layers, and business logic, and used TypeScript on parts of the project.",
       "With another engineer, built a proximity check for the Office of Cannabis Management that shows examiners whether a location complies with the regulator's siting rules.",
