@@ -1,0 +1,25 @@
+@page { size: letter; margin: 0.65in 0.75in; }
+
+.resume {
+  max-width: 7.6in; margin: 0 auto; padding: 24px 20px 64px;
+  color: #16191b; background: #fff; font-size: 15px; line-height: 1.42;
+}
+.resume h1 { font: 700 30px/1.1 var(--body); margin: 0 0 4px; }
+.resume h2 { font: 700 18px/1.2 var(--body); margin: 18px 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid #8a9296; break-after: avoid; }
+.resume h3 { font: 400 15px/1.35 var(--body); margin: 10px 0 2px; break-after: avoid; }
+.resume p { margin: 0; }
+.resume .role { font-weight: 700; }
+.resume .job-note { font-style: italic; break-after: avoid; }
+.resume ul { margin: 4px 0 0; padding-left: 20px; }
+.resume li { margin: 2px 0; break-inside: avoid; }
+.resume a { color: inherit; }
+.resume .toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.resume .toolbar button { font-weight: 600; padding: 8px 16px; border: 0; border-radius: 999px; background: #ffc928; color: #153243; }
+
+@media print {
+  .resume { max-width: none; padding: 0; font-size: 10.6pt; line-height: 1.36; }
+  .resume h1 { font-size: 21pt; }
+  .resume h2 { font-size: 12.5pt; margin-top: 11pt; }
+  .resume h3 { font-size: 10.6pt; }
+  .resume .toolbar { display: none; }
+}

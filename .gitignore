@@ -1,0 +1,8 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+# Résumé files carry a phone number, so they stay out of the repo
+/reference/
+/resume/
