@@ -43,10 +43,9 @@ button { cursor: pointer; }
 .intro h1 { font: 400 clamp(52px, 7.2vw, 108px)/.92 var(--display); margin: 0 0 36px; text-wrap: balance; }
 .intro p { font-size: 20px; line-height: 1.45; margin: 0 0 28px; max-width: 34ch; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
-.primary { border: 0; border-radius: 999px; background: var(--sun); font-weight: 700; font-size: 17px; padding: 13px 26px; transition: background .15s; }
-.primary:hover { background: #ffd95e; }
-.intro .primary { background: var(--ink); color: #fff; }
-.intro .primary:hover { background: #21485e; }
+/* White on ink, not ink on yellow: forced dark modes turn that into pale text on orange */
+.primary { border: 0; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; font-size: 17px; padding: 13px 26px; transition: background .15s; }
+.primary:hover { background: #21485e; }
 .quiet { color: var(--ink); font-weight: 600; text-underline-offset: 4px; }
 
 /* Cards */
@@ -121,7 +120,7 @@ button { cursor: pointer; }
 .itinerary button:hover { background: var(--sun-pale); }
 .itinerary button[aria-current] { background: var(--ink); color: #fff; }
 .in-flight { position: absolute; left: 50%; bottom: 100px; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; font-weight: 600; white-space: nowrap; background: var(--paper); border-radius: 999px; padding: 6px 6px 6px 20px; }
-.in-flight button { border: 0; border-radius: 999px; background: var(--sun); font-weight: 700; font-size: 15px; padding: 7px 16px; }
+.in-flight button { border: 0; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; font-size: 15px; padding: 7px 16px; }
 
 /* Things standing on the map */
 .scene-marker { pointer-events: none; z-index: 3; }
