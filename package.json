@@ -12,6 +12,7 @@
     "resume:pdf": "node scripts/resume-pdf.ts"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "maplibre-gl": "^5.24.2",
     "next": "^16.5.2",
     "react": "^19.3.1",
